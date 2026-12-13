@@ -380,6 +380,7 @@
 <style id="measure">/* text measure: about 65-70 characters a line */
 html body .hero .hero__lead,html body .section-head p,html body #lineage .section-head p,html body #inside .section-head p,.author p,.excerpt p,.spirit__text p{max-width:560px !important}
 </style>
+<style id="articles-css">#articles .grid{row-gap:28px}#articles .grid>.menu-card{grid-column:auto / span 4!important}@media (max-width:720px){#articles .grid>.menu-card{grid-column:1 / -1!important}}#articles .panel{flex:none!important;aspect-ratio:3/2!important;overflow:hidden;height:auto!important;min-height:0!important;margin:0!important;padding:0!important}#articles .panel img{width:100%!important;height:100%!important;object-fit:cover!important;display:block;max-height:none!important}#articles .menu-card{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit}#articles .menu-card:hover .t-card{text-decoration:underline}</style>
 </head>
 <style>
   .hero--product .hero__stage, .hero.hero--product .hero__stage { aspect-ratio: 1 / 1 !important; width: min(100%, 560px) !important; background: #f4f4f4; }
@@ -409,6 +410,7 @@ html body .hero .hero__lead,html body .section-head p,html body #lineage .sectio
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item"><a class="nav__link" href="#inside">Inside the book</a></div>
       <div class="nav__item"><a class="nav__link" href="#read">Read</a></div>
+      <div class="nav__item"><a class="nav__link" href="#articles">Articles</a></div>
       <div class="nav__item"><a class="nav__link" href="#edition">Price</a></div>
       <div class="nav__item"><a class="nav__link" href="#author">Author</a></div>
     </nav>
@@ -520,6 +522,38 @@ html body .hero .hero__lead,html body .section-head p,html body #lineage .sectio
       </div>
     </div>
   </section>
+
+  <section class="section" id="articles" aria-labelledby="articles-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="articles-h">Articles about Yuval on TORAART</h2>
+      </div>
+      <div class="grid">
+            <a class="menu-card span-4" href="who-is-yuval/">
+              <div class="panel"><img class="frame__img" src="share.jpg" alt="" loading="lazy"></div>
+              <span class="t-card">Who Is Yuval?</span>
+              <span class="t-small muted">The first musician named in Genesis, and what he says about the calling of an artist</span>
+            </a>
+            <a class="menu-card span-4" href="../articles/jubal-the-father-of-all-musicians.html">
+              <div class="panel"><img class="frame__img" src="../articles/img/2026/11/jubal-the-father-of-all-musicians.jpg" alt="" loading="lazy"></div>
+              <span class="t-card">Jubal: The Father of All Musicians</span>
+              <span class="t-small muted">An art midrash on Gen 4:21</span>
+            </a>
+            <a class="menu-card span-4" href="../articles/music-and-torah.html">
+              <div class="panel"><img class="frame__img" src="../articles/img/2014/08/Darovanie-Tory-musika.jpg" alt="" loading="lazy"></div>
+              <span class="t-card">Music and Torah</span>
+              <span class="t-small muted">Daniel Kruglov's weekly musical interpretations of the Torah portions</span>
+            </a>
+            <a class="menu-card span-4" href="../articles/torah-and-the-language-of-music.html">
+              <div class="panel"><img class="frame__img" src="../articles/img/2014/08/toraart-4.jpg" alt="" loading="lazy"></div>
+              <span class="t-card">Torah and the Language of Music</span>
+              <span class="t-small muted">Which musical language suits an interpretation of the Bible</span>
+            </a>
+      </div>
+      <p style="margin-top:24px">More on creativity in the Bible: <a href="../articles/art-midrash/index.html">Art Midrash on TORAART</a></p>
+    </div>
+  </section>
+
 
   <section class="section" id="author" aria-labelledby="author-h">
     <div class="wrap">
